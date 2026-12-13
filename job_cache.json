@@ -1,677 +1,5 @@
 [
   {
-    "title": "Software Engineer - AVP",
-    "company": "Barclays",
-    "location": "Building 300-Whippany Campus, Jefferson Park",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Building-300-Whippany-Campus-Jefferson-Park/Software-Engineer---AVP_JR-0000143821",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000143821"
-  },
-  {
-    "title": "Senior Risk Analytics Software Engineer - AVP",
-    "company": "Barclays",
-    "location": "Building 300-Whippany Campus, Jefferson Park",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Building-300-Whippany-Campus-Jefferson-Park/Senior-Risk-Analytics-Software-Engineer---AVP_JR-0000127742",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000127742"
-  },
-  {
-    "title": "Product Owner - AI",
-    "company": "Barclays",
-    "location": "2 Locations",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Bengaluru-Maruthi-Onyx---TESCO-TSA/Vice-President---AI-Engineer_JR-0000102510",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000102510"
-  },
-  {
-    "title": "GCP Infrastructure Engineer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/GCP-Infrastructure-Engineer_JR-0000110023-4",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000110023-4"
-  },
-  {
-    "title": "Customer Journey Labs Software Engineer - AVP",
-    "company": "Barclays",
-    "location": "Bengaluru, Maruthi Onyx - TESCO TSA",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Bengaluru-Maruthi-Onyx---TESCO-TSA/Customer-Journey-Labs-Software-Engineer---AVP_JR-0000133250-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000133250-1"
-  },
-  {
-    "title": "Sr. Developer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Sr-Developer_JR-0000111467-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000111467-1"
-  },
-  {
-    "title": "Sr. Developer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Sr-Developer_JR-0000111458",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000111458"
-  },
-  {
-    "title": "UTIF Senior Full Stack Developer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/UTIF-Senior-Full-Stack-Developer_JR-0000134886",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000134886"
-  },
-  {
-    "title": "AVP Senior Software Engineer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/AVP-Senior-Software-Engineer_JR-0000134527-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000134527-1"
-  },
-  {
-    "title": "SAP Security & GRC Developer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/SAP-Security---GRC-Developer_JR-0000059400",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000059400"
-  },
-  {
-    "title": "Full Stack Java designer/developer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Full-Stack-Java-designer-developer_JR-0000089232",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000089232"
-  },
-  {
-    "title": "Network Engineering CORE",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Network-Engineering-CORE_JR-0000105745",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000105745"
-  },
-  {
-    "title": "Gateway Delivery Lead, Barclaycard Payments, BPL",
-    "company": "Barclays",
-    "location": "Canary Wharf, 1 Churchill Place",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/Gateway-Delivery-Lead--Barclaycard-Payments--BPL_JR-0000143795",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000143795"
-  },
-  {
-    "title": "Acquiring Platform Delivery Lead, Barclaycard Payments, BPL",
-    "company": "Barclays",
-    "location": "Canary Wharf, 1 Churchill Place",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/Acquiring-Platform-Delivery-Lead--Barclaycard-Payments--BPL_JR-0000143793-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000143793-1"
-  },
-  {
-    "title": "Digital Product Manager",
-    "company": "Barclays",
-    "location": "2 Locations",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/Digital-Product-Manager_JR-0000117914-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000117914-1"
-  },
-  {
-    "title": "GCP Product Manager",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/GCP-Product-Manager_JR-0000110147-2",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000110147-2"
-  },
-  {
-    "title": "Lead Data Architect \u2013 Colleague Experience & Analytics",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Colleague-Experience-Analytics---Adoption-Engineer_JR-0000123921",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000123921"
-  },
-  {
-    "title": "Senior DevOps Engineer - Quants Infrastructure",
-    "company": "Barclays",
-    "location": "Gemini Building A, Prague",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Gemini-Building-A-Prague/Senior-DevOps-Engineer---Quants-Infrastructure_JR-0000139931",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000139931"
-  },
-  {
-    "title": "International Corporate Banking Relationship Manager - Europe",
-    "company": "Barclays",
-    "location": "9 Allee Scheffer, Luxembourg",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/9-Allee-Scheffer-Luxembourg/International-Corporate-Banking-Relationship-Manager---Europe_JR-0000139740",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000139740"
-  },
-  {
-    "title": "Digital Optimisation Manager",
-    "company": "Barclays",
-    "location": "2 Locations",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/Digital-Optimisation-Manager_JR-0000141226-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000141226-1"
-  },
-  {
-    "title": "Marketing Effectiveness Manager",
-    "company": "Barclays",
-    "location": "2 Locations",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/Marketing-Effectiveness-Manager_JR-0000141232-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000141232-1"
-  },
-  {
-    "title": "Software Engineer (API/Integration)",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer--API-Integration-_JR-0000125561-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000125561-1"
-  },
-  {
-    "title": "Infrastructure Engineer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Infrastructure-Engineer_JR-0000136409-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000136409-1"
-  },
-  {
-    "title": "Full Stack Engineer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Full-Stack-Engineer_JR-0000122758",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000122758"
-  },
-  {
-    "title": "Software Engineer - AI",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000137746",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000137746"
-  },
-  {
-    "title": "AVP - Change Demand Manager",
-    "company": "Barclays",
-    "location": "Gurugram, DLF Downtown",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Gurugram-DLF-Downtown/AVP---Change-Demand-Manager_JR-0000141376-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000141376-1"
-  },
-  {
-    "title": "Software Engineer AI",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer-AI_JR-0000130988",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000130988"
-  },
-  {
-    "title": "Customer Success Manager- Barclaycard Payments, BPL",
-    "company": "Barclays",
-    "location": "2 Locations",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/BPL-Relationship-Manager_JR-0000111662",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000111662"
-  },
-  {
-    "title": "PCM Product Commercialisation Manager",
-    "company": "Barclays",
-    "location": "The Gate Village, Dubai",
-    "posted_date": "2026-12-12",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/The-Gate-Village-Dubai/PCM-Product-Commercialisation-Manager_JR-0000138770",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000138770"
-  },
-  {
-    "title": "Business Development Director - Financial Institutions - Barclaycard Payments, BPL",
-    "company": "Barclays",
-    "location": "Canary Wharf, 1 Churchill Place",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/Business-Development-Director---Financial-Institutions---BPL_JR-0000138900",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000138900"
-  },
-  {
-    "title": "Strategy Transformation & Oversight Lead",
-    "company": "Barclays",
-    "location": "3 Locations",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Bournemouth-The-Helm-Holdenhurst-Road/Strategy-Transformation---Oversight-Lead_JR-0000103550-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000103550-1"
-  },
-  {
-    "title": "Business Development Manager",
-    "company": "Barclays",
-    "location": "3 Locations",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Edinburgh11-Melville-Crescent/Business-Development-Manager_JR-0000137808",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000137808"
-  },
-  {
-    "title": "Business Development Director",
-    "company": "Barclays",
-    "location": "Birmingham, One Snow Hill",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Birmingham-One-Snow-Hill/Business-Development-Director_JR-0000141978",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000141978"
-  },
-  {
-    "title": "Senior Full Stack Developer",
-    "company": "Barclays",
-    "location": "Canary Wharf, 1 Churchill Place",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/Senior-Full-Stack-Developer_JR-0000137196",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000137196"
-  },
-  {
-    "title": "Software Engineer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer_JR-0000130274",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000130274"
-  },
-  {
-    "title": "Investment Advisor",
-    "company": "Barclays",
-    "location": "Canary Wharf, 1 Churchill Place",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/Investment-Advisor_JR-0000142102",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000142102"
-  },
-  {
-    "title": "ICB Finance Director",
-    "company": "Barclays",
-    "location": "Canary Wharf, 1 Churchill Place",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/ICB-Finance-Director_JR-0000141454",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000141454"
-  },
-  {
-    "title": "Assistant Vice President - Applied AI Engineer",
-    "company": "Barclays",
-    "location": "Bengaluru, Maruthi Onyx - TESCO TSA",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Bengaluru-Maruthi-Onyx---TESCO-TSA/Assistant-Vice-President---Applied-AI-Engineer_JR-0000101370-3",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000101370-3"
-  },
-  {
-    "title": "Lead Engineer - AI Platform",
-    "company": "Barclays",
-    "location": "2 Locations",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Lead-Engineer---AI-Platform_JR-0000101375-3",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000101375-3"
-  },
-  {
-    "title": "Software Engineer - AI",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000136056",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000136056"
-  },
-  {
-    "title": "Software Engineer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer_JR-0000132173-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000132173-1"
-  },
-  {
-    "title": "FullStack Developer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/FullStack-Developer_JR-0000111862",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000111862"
-  },
-  {
-    "title": "Business Analyst",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Business-Analyst_JR-0000111717-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000111717-1"
-  },
-  {
-    "title": "Data Developer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Developer_JR-0000111744-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000111744-1"
-  },
-  {
-    "title": "Data Developer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Developer_JR-0000111714-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000111714-1"
-  },
-  {
-    "title": "Data/ETL Designer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-ETL-Designer_JR-0000111720-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000111720-1"
-  },
-  {
-    "title": "Data Developer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Developer_JR-0000111751-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000111751-1"
-  },
-  {
-    "title": "VP - Project Manager, Planning & Execution APAC (Markets)",
-    "company": "Barclays",
-    "location": "Hong Kong, Cheung Kong Center",
-    "posted_date": "2026-12-11",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Hong-Kong-Cheung-Kong-Center/VP---Project-Manager--Planning---Execution-APAC--Markets-_JR-0000119159-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000119159-1"
-  },
-  {
-    "title": "Mexico Settlement CTB",
-    "company": "Barclays",
-    "location": "Mexico City, Avenida Paseo de la Reforma 505",
-    "posted_date": "2026-12-10",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Mexico-City-Avenida-Paseo-de-la-Reforma-505/Mexico-Settlement-CTB_JR-0000096816-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000096816-1"
-  },
-  {
-    "title": "Senior Bid Manager - Barclaycard Payments,  BPL",
-    "company": "Barclays",
-    "location": "Canary Wharf, 1 Churchill Place",
-    "posted_date": "2026-12-10",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/Senior-Bid-Manager-BPL_JR-0000137558",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000137558"
-  },
-  {
-    "title": "Engineering Manager - VP",
-    "company": "Barclays",
-    "location": "Building 400-Whippany Campus, Jefferson Park",
-    "posted_date": "2026-12-10",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Building-400-Whippany-Campus-Jefferson-Park/Vice-President--Senior-Developer_JR-0000125868",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000125868"
-  },
-  {
-    "title": "Enterprise Architect \u2013 APACME",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-10",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Lead-Architect-Cash-Management-and-Liquidity_JR-0000092834",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000092834"
-  },
-  {
-    "title": "Relationship Director - Coverage Officer Italy",
-    "company": "Barclays",
-    "location": "Italy - Default Legacy Site",
-    "posted_date": "2026-12-10",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Italy---Default-Legacy-Site/Relationship-Director---Coverage-Officer-Italy_JR-0000102576",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000102576"
-  },
-  {
-    "title": "(LFT) Prime Risk Full Stack Senior Developer \u2013 VP",
-    "company": "Barclays",
-    "location": "Hong Kong, Cheung Kong Center",
-    "posted_date": "2026-12-10",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Hong-Kong-Cheung-Kong-Center/XMLNAME--LFT--Prime-Risk-Full-Stack-Senior-Developer---VP_JR-0000119376",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000119376"
-  },
-  {
-    "title": "Synthetics Senior Java Developer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-10",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Synthetics-Senior-Java-Developer_JR-0000113663",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000113663"
-  },
-  {
-    "title": "Senior Synthetics QA Automation developer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-10",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Senior-Synthetics-QA-Automation-developer_JR-0000113601-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000113601-1"
-  },
-  {
-    "title": "Developer",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-10",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Developer_JR-0000087461",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000087461"
-  },
-  {
-    "title": "Principal Engineer - Database",
-    "company": "Barclays",
-    "location": "Pune, Gera Commerzone SEZ",
-    "posted_date": "2026-12-10",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Principal-Engineer---Database_JR-0000096170",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000096170"
-  },
-  {
-    "title": "Economic Crime Risk Manager - Product Review",
-    "company": "Barclays",
-    "location": "2 Locations",
-    "posted_date": "2026-12-10",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/Economic-Crime-Risk-Manager---Product-Review_JR-0000117737",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000117737"
-  },
-  {
-    "title": "RPA Sr. Developer - Blue prism & UI Path",
-    "company": "Barclays",
-    "location": "Noida, Candor TechSpace",
-    "posted_date": "2026-12-10",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Noida-Candor-TechSpace/RPA-Sr-Developer---Blue-prism---UI-Path_JR-0000136190-1",
-    "description": null,
-    "source": "workday",
-    "external_id": "JR-0000136190-1"
-  },
-  {
-    "title": "VP \u2013 Lead Business Analyst (DQ)",
-    "company": "Barclays",
-    "location": "India",
-    "posted_date": "2026-12-09",
-    "url": "https://www.adzuna.in/details/5996263564?utm_medium=api&utm_source=27480221",
-    "description": "Job Description Purpose of the role To manage change projects that help the organisation achieve its strategic objectives, while ensuring that projects are delivered on time, within budget, in control and in compliance with regulatory requirements and internal policies and procedures. Accountabilities Management of change projects within the organisation, ensuring that they are delivered on time, within scope, budget, and to the required quality standards. Development and management of project \u2026",
-    "source": "adzuna"
-  },
-  {
-    "title": "Business Analyst",
-    "company": "Barclays",
-    "location": "India",
-    "posted_date": "2026-12-12",
-    "url": "https://www.adzuna.in/details/6001443122?utm_medium=api&utm_source=27480221",
-    "description": "Job Description Purpose of the role To design, develop and improve software, utilising various engineering methodologies, that provides business, platform, and technology capabilities for our customers and colleagues. Accountabilities Development and delivery of high-quality software solutions by using industry aligned programming languages, frameworks, and tools. Ensuring that code is scalable, maintainable, and optimized for performance. Cross-functional collaboration with product managers, d\u2026",
-    "source": "adzuna"
-  },
-  {
-    "title": "Large Holdings Business Analyst",
-    "company": "Barclays",
-    "location": "India",
-    "posted_date": "2026-12-10",
-    "url": "https://www.adzuna.in/details/5998118628?utm_medium=api&utm_source=27480221",
-    "description": "Job Description Purpose of the role To support the organisation, achieve its strategic objectives by the identification of business requirements and solutions that address business problems and opportunities. Accountabilities Identification and analysis of business problems and client requirements that require change within the organisation. Development of business requirements that will address business problems and opportunities. Collaboration with stakeholders to ensure that proposed solutio\u2026",
-    "source": "adzuna"
-  },
-  {
-    "title": "Senior Business Analyst",
-    "company": "Barclays",
-    "location": "India",
-    "posted_date": "2026-12-09",
-    "url": "https://www.adzuna.in/details/5996266759?utm_medium=api&utm_source=27480221",
-    "description": "Job Description Purpose of the role To build and maintain the systems that collect, store, process, and analyse data, such as data pipelines, data warehouses and data lakes to ensure that all data is accurate, accessible, and secure. Accountabilities Build and maintenance of data architectures pipelines that enable the transfer and processing of durable, complete and consistent data. Design and implementation of data warehoused and data lakes that manage the appropriate data volumes and velocit\u2026",
-    "source": "adzuna"
-  },
-  {
-    "title": "Business Analyst (DQ)",
-    "company": "Barclays",
-    "location": "India",
-    "posted_date": "2026-12-09",
-    "url": "https://www.adzuna.in/details/5996271373?utm_medium=api&utm_source=27480221",
-    "description": "Job Description Purpose of the role To build and maintain the systems that collect, store, process, and analyse data, such as data pipelines, data warehouses and data lakes to ensure that all data is accurate, accessible, and secure. Accountabilities Build and maintenance of data architectures pipelines that enable the transfer and processing of durable, complete and consistent data. Design and implementation of data warehoused and data lakes that manage the appropriate data volumes and velocit\u2026",
-    "source": "adzuna"
-  },
-  {
-    "title": "Senior Business Analyst (DQ)",
-    "company": "Barclays",
-    "location": "Chennai, Tamil Nadu",
-    "posted_date": "2026-12-08",
-    "url": "https://www.adzuna.in/details/5994548192?utm_medium=api&utm_source=27480221",
-    "description": "Join us as a \u201cSenior Business Analyst (DQ)\" at Barclays, where you'll spearhead the evolution of our digital landscape, driving innovation and excellence. You'll harness cutting-edge technology to revolutionise our digital offerings, ensuring unapparelled customer experiences. You may be assessed on the key critical skills relevant for success in role, such as experience with, skills to meet business requirement as well as job-specific skillsets. To be successful as a \u201cSenior Business Analyst (\u2026",
-    "source": "adzuna"
-  },
-  {
-    "title": "Senior Business Analyst (DQ)",
-    "company": "Barclays",
-    "location": "India",
-    "posted_date": "2026-12-08",
-    "url": "https://www.adzuna.in/details/5994788823?utm_medium=api&utm_source=27480221",
-    "description": "Job Description Purpose of the role To design, develop and improve software, utilising various engineering methodologies, that provides business, platform, and technology capabilities for our customers and colleagues. Accountabilities Development and delivery of high-quality software solutions by using industry aligned programming languages, frameworks, and tools. Ensuring that code is scalable, maintainable, and optimized for performance. Cross-functional collaboration with product managers, d\u2026",
-    "source": "adzuna"
-  },
-  {
-    "title": "Avaloq Business Analyst",
-    "company": "Barclays",
-    "location": "India",
-    "posted_date": "2026-12-02",
-    "url": "https://www.adzuna.in/details/5986468069?utm_medium=api&utm_source=27480221",
-    "description": "Job Description Purpose of the role To support the organisation, achieve its strategic objectives by the identification of business requirements and solutions that address business problems and opportunities. Accountabilities Identification and analysis of business problems and client requirements that require change within the organisation. Development of business requirements that will address business problems and opportunities. Collaboration with stakeholders to ensure that proposed solutio\u2026",
-    "source": "adzuna"
-  },
-  {
     "title": "BA Wealth Data - WPB - GCB5",
     "company": "Capco",
     "location": "Pune, Maharashtra",
@@ -690,13 +18,104 @@
     "source": "adzuna"
   },
   {
-    "title": "VP Software Engineer, FIC Sales Technology",
-    "company": "Deutsche Bank",
-    "location": "Bangalore, Karnataka",
+    "title": "Custody Product Management - Vice President",
+    "company": "Citi",
+    "location": "Bangkok Thailand",
+    "posted_date": "2026-12-09",
+    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Bangkok-Thailand/Custody-Product-Management---Vice-President_261012867",
+    "description": null,
+    "source": "workday",
+    "external_id": "261012867"
+  },
+  {
+    "title": "Asset Servicing Product Manager (Vice President)",
+    "company": "Citi",
+    "location": "Dublin  Ireland",
+    "posted_date": "2026-12-09",
+    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Dublin--Ireland/Asset-Servicing-Product-Manager--Vice-President-_261013076",
+    "description": null,
+    "source": "workday",
+    "external_id": "261013076"
+  },
+  {
+    "title": "Product Specialist (Officer)",
+    "company": "Citi",
+    "location": "Kowloon  Hong Kong",
+    "posted_date": "2026-12-09",
+    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Kowloon--Hong-Kong/Product-Specialist--Officer-_261013420",
+    "description": null,
+    "source": "workday",
+    "external_id": "261013420"
+  },
+  {
+    "title": "Senior Product Manager for Core Payments/ Commercial Cards - SVP",
+    "company": "Citi",
+    "location": "THE SUMMIT - CIUDAD DE MEXICO",
+    "posted_date": "2026-12-08",
+    "url": "https://citi.wd5.myworkdayjobs.com/2/job/THE-SUMMIT---CIUDAD-DE-MEXICO/Senior-Product-Manager-for-Commercial-Cards---SVP_26996463",
+    "description": null,
+    "source": "workday",
+    "external_id": "26996463"
+  },
+  {
+    "title": "Senior Product Manager - Digital Payments",
+    "company": "Citi",
+    "location": "4 Locations",
+    "posted_date": "2026-12-07",
+    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Senior-Product-Manager---Digital-Payments_261013136",
+    "description": null,
+    "source": "workday",
+    "external_id": "261013136"
+  },
+  {
+    "title": "Product Management Lead Analyst",
+    "company": "Citi",
+    "location": "3 Locations",
+    "posted_date": "2026-12-02",
+    "url": "https://citi.wd5.myworkdayjobs.com/2/job/NC-CHARLOTTE-BALLANTYNE/Product-Management-Lead-Analyst_261005754-1",
+    "description": null,
+    "source": "workday",
+    "external_id": "261005754-1"
+  },
+  {
+    "title": "Investor Services Foreign Exchange Product Manager",
+    "company": "Citi",
+    "location": "Singapore  Singapore",
+    "posted_date": "2026-12-02",
+    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Singapore--Singapore/Investor-Services-Foreign-Exchange-Product-Manager_261012763",
+    "description": null,
+    "source": "workday",
+    "external_id": "261012763"
+  },
+  {
+    "title": "UAE Payments Product Manager, Senior Vice President",
+    "company": "Citi",
+    "location": "Dubai United Arab Emirates",
     "posted_date": "2026-12-01",
-    "url": "https://www.adzuna.in/details/5984346298?utm_medium=api&utm_source=27480221",
-    "description": "This job is with Deutsche Bank, an inclusive employer and a member of myGwork \u2013 the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Position Overview Role Description Join the Bluespace CRM Platform Technology team within Deutsche Bank\u2019s Client 360 Technology organization. As a VP Software Engineer, you will be a pivotal and influential member, driving the evolution of strategic CRM for IB and CB sales professionals. This is a unique and e\u2026",
-    "source": "adzuna"
+    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Dubai-United-Arab-Emirates/UAE-Payments-Product-Manager--Senior-Vice-President_261013240",
+    "description": null,
+    "source": "workday",
+    "external_id": "261013240"
+  },
+  {
+    "title": "Technology Product Management Senior Analyst - Assistant Vice President",
+    "company": "Citi",
+    "location": "Pune Maharashtra India",
+    "posted_date": "2026-12-01",
+    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Technology-Product-Management-Senior-Analyst---Assistant-Vice-President_26997835",
+    "description": null,
+    "source": "workday",
+    "external_id": "26997835"
+  },
+  {
+    "title": "Director, Product Management \u2013 FX Payments",
+    "company": "Citi",
+    "location": "New York New York United States",
+    "posted_date": "2026-11-30",
+    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Director--Product-Management---FX-Payments_261013273",
+    "description": null,
+    "source": "workday",
+    "external_id": "261013273"
   },
   {
     "title": "Director, Product Management",
